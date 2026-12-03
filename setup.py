@@ -20,7 +20,7 @@ setup(
     long_description_content_type="text/markdown",
     url="https://github.com/CognitiveInsight-ai/agei-sdk-python",
     license="Apache-2.0",
-    packages=find_packages(),
+    packages=find_packages(include=["agei_sdk", "agei_sdk.*"]),
     classifiers=[
         "Development Status :: 4 - Beta",
         "Intended Audience :: Developers",
@@ -51,6 +51,7 @@ setup(
     project_urls={
         "Bug Reports": "https://github.com/CognitiveInsight-ai/agei-sdk-python/issues",
         "Source": "https://github.com/CognitiveInsight-ai/agei-sdk-python",
-        "Documentation": "https://cognitiveinsight.ai",
+        "Documentation": "https://agei.cognitiveinsight.ai/python-sdk",
+        "API Reference": "https://agei.cognitiveinsight.ai/api-documentation",
     },
 )
