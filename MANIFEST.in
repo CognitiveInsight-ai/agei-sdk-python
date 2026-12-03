@@ -1,0 +1,12 @@
+include README.md
+include LICENSE
+include NOTICE
+include requirements.txt
+include pytest.ini
+recursive-include agei_sdk *.py
+recursive-include tests *.py
+exclude *.pyc
+exclude __pycache__
+exclude .pytest_cache
+exclude htmlcov
+exclude .coverage

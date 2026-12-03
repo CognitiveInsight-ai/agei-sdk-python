@@ -1,0 +1,22 @@
+CognitiveInsight LLC — Copyright, Attribution, and Trademark Notice (AGEI Python SDK)
+Copyright © 2025–2026 CognitiveInsight LLC. All Rights Reserved where applicable.
+Author and Original Developer: Denzil James Greenwood
+
+1. AGEI Python SDK (`agei_sdk/`, `examples/`, `tests/`, `docs/`):
+   Licensed under the Apache License, Version 2.0 — see LICENSE.
+
+2. Trademarks, Service Marks, Brand Assets, and Domain Names:
+   "CognitiveInsight", "CognitiveInsight LLC", "CognitiveInsight.ai", "AGEI",
+   "CIAF", "LCM", "AIEVI", "ZeroTrustVault", and all associated logos and
+   domain names are trademarks or proprietary brand assets of CognitiveInsight LLC.
+   The Apache License, Version 2.0 does not grant any right or license to use
+   CognitiveInsight LLC trademarks, logos, or brand identity except as required
+   for reasonable and customary use in describing the origin of the Work and
+   reproducing the content of this NOTICE file.
+
+3. Third-Party Dependencies:
+   Remain subject to their respective upstream licenses.
+
+Commercial Licensing & Platform Contact: founder@cognitiveinsight.ai
+Website: https://cognitiveinsight.ai
+Repository: https://github.com/CognitiveInsight-ai/agei-sdk-python
