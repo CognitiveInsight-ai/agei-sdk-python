@@ -294,13 +294,13 @@ client = AGEIClient(
 ### Documentation
 - [Quick Start Guide](docs/PYTHON_SDK_QUICKSTART.md)
 - [Examples](examples/)
-- [Platform Website](https://cognitiveinsight.ai)
+- [Platform Website](https://agei.cognitiveinsight.ai)
 
 ### Support
 - **SDK Issues**: Use the "Report SDK Issue" button in your AGEI dashboard
-- **Email**: support@agei.dev  
+- **Email**: founder@cognitiveinsight.ai
 - **GitHub Issues**: [CognitiveInsight-ai/agei-sdk-python/issues](https://github.com/CognitiveInsight-ai/agei-sdk-python/issues)
-- **Community**: [Discord/Slack](https://community.agei.dev)
+
 
 ### Quick Support Form
 Submit issues directly from your code:
