@@ -299,6 +299,7 @@ client = AGEIClient(
 ### Support
 - **SDK Issues**: Use the "Report SDK Issue" button in your AGEI dashboard
 - **Email**: founder@cognitiveinsight.ai
+- **GitHub Discussions**: [CognitiveInsight-ai/agei-sdk-python/discussions](https://github.com/CognitiveInsight-ai/agei-sdk-python/discussions)
 - **GitHub Issues**: [CognitiveInsight-ai/agei-sdk-python/issues](https://github.com/CognitiveInsight-ai/agei-sdk-python/issues)
 
 

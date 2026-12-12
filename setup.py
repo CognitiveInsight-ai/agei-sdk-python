@@ -50,6 +50,7 @@ setup(
     },
     project_urls={
         "Bug Reports": "https://github.com/CognitiveInsight-ai/agei-sdk-python/issues",
+        "Discussions": "https://github.com/CognitiveInsight-ai/agei-sdk-python/discussions",
         "Source": "https://github.com/CognitiveInsight-ai/agei-sdk-python",
         "Documentation": "https://agei.cognitiveinsight.ai/python-sdk",
         "API Reference": "https://agei.cognitiveinsight.ai/api-documentation",

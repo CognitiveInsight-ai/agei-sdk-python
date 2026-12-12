@@ -1,0 +1,37 @@
+title: "[Q&A]: "
+labels:
+  - "question"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for asking a question about the AGEI Python SDK! Please avoid sharing API keys, tokens, or sensitive customer payloads.
+  - type: input
+    id: sdk_version
+    attributes:
+      label: AGEI SDK Version
+      description: What version of `agei-sdk` are you using? (Run `python -c "import agei_sdk; print(agei_sdk.__version__)"`)
+      placeholder: "e.g., 0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: python_version
+    attributes:
+      label: Python Version
+      description: What Python version and OS are you running?
+      placeholder: "e.g., Python 3.11 on Ubuntu 22.04"
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Question & Context
+      description: Describe what you are trying to do and where you got stuck.
+    validations:
+      required: true
+  - type: textarea
+    id: snippet
+    attributes:
+      label: Minimal Code Snippet (Optional)
+      description: Share a sanitized snippet showing how you initialize `AgeiClient` and call the SDK.
+      render: python

@@ -232,7 +232,7 @@ Verify `setup.py` includes all required packages in `install_requires`.
 ## Support
 
 For publishing issues:
-- Email: support@agei.dev
+- Email: founder@cognitiveinsight.ai
 - GitHub: Create an issue in the repository
 - Slack: #sdk-support channel
 
